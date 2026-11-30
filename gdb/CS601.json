@@ -21,5 +21,12 @@
     "title": "*CS601 - GDB Solution By malik*",
     "text": "*CS601 - GDB Solution By malik*\n\n*Your choice:* Latency\n\n*Reason 1:* Latency measures the time taken for data to travel from sender to receiver and a lower latency ensures faster responses during real time gameplay\n\n*Reason 2:* Reducing latency minimizes delays between player actions and game responses which improves synchronization and provides a smoother gaming experience\n\n*",
     "savedAt": "2026-11-30T15:30:29.373Z"
+  },
+  {
+    "id": "gdbmx3fe9zhr35",
+    "code": "CS601",
+    "title": "📚 *GDB — CS601*",
+    "text": "📚 *GDB — CS601*\n\n*GDB CS601 Solution by Nina*\n\nYour choice: Latency\n\nReason 1: The scenario already states that bandwidth is sufficient and the required data is being delivered. Since the pipe is wide enough, adding more bandwidth or pushing more throughput won't fix the delay. The actual problem is the round-trip time — how long a packet takes to travel to the server and back. That is latency, and it is the only characteristic that directly maps to the \"delay between performing an action and seeing the response\" complaint.\n\nReason 2: Multiplayer gaming is real-time. Even a 50 ms gap between a player pressing \"shoot\" and the other player's screen updating makes the game feel broken and unfair. Bandwidth and throughput describe volume and speed of data transfer, but they say nothing about how quickly the first bit reaches the destination. Reducing latency keeps those round-trips short enough that gameplay stays smooth and responsive.\n\nFor example, a gamer on a fibre line with 1 Gbps bandwidth (plenty of throughput) will still feel lag if the routing path adds 80 ms of latency. Dropping that latency to around 15 ms, the same connection suddenly feels instant. So as the network admin here, I would prioritise latency above all else.",
+    "savedAt": "2026-11-30T15:31:25.828Z"
   }
 ]
