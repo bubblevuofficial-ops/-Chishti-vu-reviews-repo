@@ -1,74 +1,80 @@
 [
- {
-  "id": "ddd7df5c048dbfd3",
-  "subject": "ENG523",
-  "term": "FINALTERM",
-  "experience": "• MCQs: s from files, a few from handouts\n\n• -potter defined contrived data -3 approaches to study media discourse -acc to winter, how is relationship in clauses signaled -define corpus -what is meant by process in terms of transitivity -main concept of linguistic anthropology -main concern of EAP",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T18:05:19.881Z"
- },
- {
-  "id": "931f544e2def9197",
-  "subject": "ENG523",
-  "term": "FINALTERM",
-  "experience": "• MCQs: 's kuch toolkit sy thy or kuch handots sy thy\n\n• Short Questions: 1) Define sociolinguistics 2) define rhythm 3) principles of discourse analysis 4) text and text linguistics\n\n• Long Questions: 1) relation between beats and rhythm 2) discourse analytical approach 3) five factors that affects cultural and social context of genre\n\n• questions questions",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T18:05:20.887Z"
- },
- {
-  "id": "40520693a9c6f0cd",
-  "subject": "ENG523",
-  "term": "FINALTERM",
-  "experience": "• MCQs: s 100% from maha Malik file\n\n• Short Questions: Media Discourse\n\n• Long Questions: Historical Discourse\n\n• questions Linguistic Anthropology Cataphoric and Anaphoric Reference questions Factors in Examining Social and Cultural Genres Steps for Developing a Good Research Topic",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T18:05:21.881Z"
- },
- {
-  "id": "03b3b53ae01f8c6d",
-  "subject": "ENG523",
-  "term": "FINALTERM",
-  "experience": "• MCQs: s 80% files sey thay\n\n• Timing 8. Implication of discourse analysis.",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T18:05:22.296Z"
- },
- {
-  "id": "b487bfce6c3edefe",
-  "subject": "ENG523",
-  "term": "FINALTERM",
-  "experience": "• MCQs: s were from Paradox mcqs\n\n• Describe the subject verb agreement and the rule of the subject verb for relative clause?",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T18:05:23.984Z"
- },
- {
-  "id": "50c0044172e9a350",
-  "subject": "ENG523",
-  "term": "FINALTERM",
-  "experience": "• MCQs: s were from Paradox mcqs files\n\n• All Sociolinguistics Define discourse Define term text in text linguistics Describe text Describe sociolinguistics Describe subject verb agreement and the rule of the subject verb for relative clause Bs yehi yd Hai jazakALLAH khair paradox",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T18:05:31.203Z"
- },
- {
-  "id": "0556e143fc06b34d",
-  "subject": "ENG523",
-  "term": "FINALTERM",
-  "experience": "• MCQs: s File mn se ni thy baqi Merged File se thy.\n\n• Short Questions: 1. Bloor and Bloor Note on Substitution and Ellipsis\n\n• Long Questions: 1. Importance of Interactional Sociolinguistics\n\n• Almost 8 to 9 • proposes “the thematic element in a clause is the first element which results from choice. 1. 2. 3. 4. What has discourse analysis told us about EAP?",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T18:05:32.519Z"
- },
- {
-  "id": "49897f6f6d5ff226",
-  "subject": "ENG523",
-  "term": "FINALTERM",
-  "experience": "• MCQs: s from paradox...almost 7 to 8 mcqs were from handouts....\n\n• Short Questions: Transitivity long\n\n• Long Questions: Discourse analysis aur me bhol Gai but ...\n\n• Subjective: and objective files\n\n• Mostly s from paradox... almost 7 to 8 s were from handouts....",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T18:05:33.104Z"
- },
- {
-  "id": "11fa6d11349ca642",
-  "subject": "ENG523",
-  "term": "FINALTERM",
-  "experience": "• Long Questions: Discourse analysis and eap relationship\n\n• Subjective: current papers sy repeat hoa\n\n• Quiz 70% file 30% handouts Bloor substitution and ellipsis Peter text retrieve Media discourse Eap Cultural anthropology R ek r bhol gia",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T18:05:34.005Z"
- }
+  {
+    "id": "ddd7df5c048dbfd3",
+    "subject": "ENG523",
+    "term": "FINALTERM",
+    "experience": "• MCQs: s from files, a few from handouts\n\n• -potter defined contrived data -3 approaches to study media discourse -acc to winter, how is relationship in clauses signaled -define corpus -what is meant by process in terms of transitivity -main concept of linguistic anthropology -main concern of EAP",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T18:05:19.881Z"
+  },
+  {
+    "id": "931f544e2def9197",
+    "subject": "ENG523",
+    "term": "FINALTERM",
+    "experience": "• MCQs: 's kuch toolkit sy thy or kuch handots sy thy\n\n• Short Questions: 1) Define sociolinguistics 2) define rhythm 3) principles of discourse analysis 4) text and text linguistics\n\n• Long Questions: 1) relation between beats and rhythm 2) discourse analytical approach 3) five factors that affects cultural and social context of genre\n\n• questions questions",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T18:05:20.887Z"
+  },
+  {
+    "id": "40520693a9c6f0cd",
+    "subject": "ENG523",
+    "term": "FINALTERM",
+    "experience": "• MCQs: s 100% from maha Malik file\n\n• Short Questions: Media Discourse\n\n• Long Questions: Historical Discourse\n\n• questions Linguistic Anthropology Cataphoric and Anaphoric Reference questions Factors in Examining Social and Cultural Genres Steps for Developing a Good Research Topic",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T18:05:21.881Z"
+  },
+  {
+    "id": "03b3b53ae01f8c6d",
+    "subject": "ENG523",
+    "term": "FINALTERM",
+    "experience": "• MCQs: s 80% files sey thay\n\n• Timing 8. Implication of discourse analysis.",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T18:05:22.296Z"
+  },
+  {
+    "id": "b487bfce6c3edefe",
+    "subject": "ENG523",
+    "term": "FINALTERM",
+    "experience": "• MCQs: s were from Paradox mcqs\n\n• Describe the subject verb agreement and the rule of the subject verb for relative clause?",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T18:05:23.984Z"
+  },
+  {
+    "id": "50c0044172e9a350",
+    "subject": "ENG523",
+    "term": "FINALTERM",
+    "experience": "• MCQs: s were from Paradox mcqs files\n\n• All Sociolinguistics Define discourse Define term text in text linguistics Describe text Describe sociolinguistics Describe subject verb agreement and the rule of the subject verb for relative clause Bs yehi yd Hai jazakALLAH khair paradox",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T18:05:31.203Z"
+  },
+  {
+    "id": "0556e143fc06b34d",
+    "subject": "ENG523",
+    "term": "FINALTERM",
+    "experience": "• MCQs: s File mn se ni thy baqi Merged File se thy.\n\n• Short Questions: 1. Bloor and Bloor Note on Substitution and Ellipsis\n\n• Long Questions: 1. Importance of Interactional Sociolinguistics\n\n• Almost 8 to 9 • proposes “the thematic element in a clause is the first element which results from choice. 1. 2. 3. 4. What has discourse analysis told us about EAP?",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T18:05:32.519Z"
+  },
+  {
+    "id": "49897f6f6d5ff226",
+    "subject": "ENG523",
+    "term": "FINALTERM",
+    "experience": "• MCQs: s from paradox...almost 7 to 8 mcqs were from handouts....\n\n• Short Questions: Transitivity long\n\n• Long Questions: Discourse analysis aur me bhol Gai but ...\n\n• Subjective: and objective files\n\n• Mostly s from paradox... almost 7 to 8 s were from handouts....",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T18:05:33.104Z"
+  },
+  {
+    "id": "11fa6d11349ca642",
+    "subject": "ENG523",
+    "term": "FINALTERM",
+    "experience": "• Long Questions: Discourse analysis and eap relationship\n\n• Subjective: current papers sy repeat hoa\n\n• Quiz 70% file 30% handouts Bloor substitution and ellipsis Peter text retrieve Media discourse Eap Cultural anthropology R ek r bhol gia",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T18:05:34.005Z"
+  },
+  {
+    "id": "chmx3foezcr235",
+    "experience": "*DISCOURSE ANALYSIS (ENG523)*\n*FALL 2026 – ASSIGNMENT*\n*TOTAL MARKS: 20*\n\n*QUESTION:*\n\nDiscourse markers play an important role in connecting ideas, maintaining coherence, and establishing logical relationships between sentences. Do you think a text can remain coherent and meaningful without the use of discourse markers? Give five arguments to support your answer.\n\n*(5 × 4 = 20 Marks)*\n\n*ANSWER:*\n\n*INTRODUCTION*\n\nDiscourse markers are words or expressions such as \"however,\" \"therefore,\" \"moreover,\" \"because,\" \"firstly,\" and \"in conclusion\" that help connect ideas and show logical relationships between sentences. They guide readers and listeners by indicating contrast, addition, cause and effect, sequence, and conclusion.\n\nIn discourse analysis, coherence refers to the logical connection and meaningful organization of ideas within a text, while cohesion refers to the linguistic devices that connect different parts of a text.\n\nAlthough discourse markers contribute to clarity and organization, they are not always necessary for a text to remain coherent. A text can communicate meaningful ideas through context, logical sequence, shared knowledge, lexical relationships, and the reader's ability to interpret information.\n\n*POSITION:*\n\nYes, I believe that a text can remain coherent and meaningful without explicit discourse markers. Coherence depends primarily on the logical relationship between ideas rather than the presence of connecting words alone.\n\nThe following five arguments support this position.\n\n*ARGUMENT 1: LOGICAL SEQUENCE OF IDEAS MAINTAINS COHERENCE (4 MARKS)*\n\n*Explanation:*\n\nA text can remain coherent when its ideas are presented in a natural and logical order. Readers can understand the relationship between sentences through the sequence of events, even when no explicit discourse markers are used.\n\nA well-organized text usually follows a recognizable pattern, such as chronological order, problem-solution structure, or cause-and-effect progression.\n\n*Example:*\n\n\"The alarm rang at six. Ali woke up. He washed his face. He prepared breakfast. He left for university.\"\n\nThis paragraph does not use explicit discourse markers such as \"firstly,\" \"then,\" \"after that,\" or \"finally.\" Nevertheless, readers can easily understand the sequence of Ali's morning activities.\n\n*Analysis:*\n\nThe chronological arrangement creates a clear relationship between the sentences. Each action naturally follows the previous one, allowing readers to construct a meaningful interpretation.\n\n*Supporting Concept:*\n\nIn discourse analysis, coherence can be established through the logical organization of information. Readers recognize familiar event sequences and understand how individual statements contribute to the overall message.\n\n*Argument Summary:*\n\nTherefore, logical sequencing can maintain coherence without requiring explicit discourse markers.\n\n*ARGUMENT 2: CONTEXT AND SHARED KNOWLEDGE SUPPORT UNDERSTANDING (4 MARKS)*\n\n*Explanation:*\n\nContext plays an essential role in interpreting discourse. Readers and listeners use their knowledge of the situation, cultural expectations, and previous experiences to understand relationships between statements.\n\nWhen speakers share sufficient background knowledge, they can interpret meanings even when logical connections are not directly expressed.\n\n*Example:*\n\nStudent A: \"The classroom is very hot.\"\n\nStudent B: \"The fan is not working.\"\n\nStudent A: \"I'll open the window.\"\n\nAlthough the conversation contains no explicit discourse markers, its meaning is clear.\n\n*Analysis:*\n\nThe participants understand that the broken fan contributes to the uncomfortable temperature and that opening the window may improve ventilation.\n\nThe logical relationships are inferred from the context rather than explained through words such as \"because\" or \"therefore.\"\n\n*Supporting Concept:*\n\nGrice's Cooperative Principle explains how listeners interpret utterances by assuming that speakers are contributing meaningfully to a conversation.\n\nThe concept of conversational implicature also helps explain how people understand meanings that are suggested rather than explicitly stated.\n\n*Argument Summary:*\n\nThus, shared knowledge and contextual interpretation can create meaningful discourse without explicit linking expressions.\n\n*ARGUMENT 3: LEXICAL COHESION CONNECTS SENTENCES WITHOUT DISCOURSE MARKERS (4 MARKS)*\n\n*Explanation:*\n\nLexical cohesion refers to the connection between different parts of a text through vocabulary relationships, including repetition, synonyms, and words belonging to the same semantic field.\n\nThese lexical relationships help readers identify the central topic and understand how sentences are connected.\n\n*Example:*\n\n\"Education plays an important role in society. Schools provide knowledge and skills. Teachers guide students. Learning creates opportunities for personal development.\"\n\nThis paragraph does not use explicit discourse markers, but it remains coherent because all sentences relate to education.\n\n*Analysis:*\n\nWords such as \"education,\" \"schools,\" \"teachers,\" \"students,\" and \"learning\" belong to the same semantic field.\n\nThese related expressions create thematic unity and help readers understand that each sentence contributes to the central topic.\n\n*Supporting Concept:*\n\nHalliday and Hasan (1976) identified lexical cohesion as an important means of connecting textual elements.\n\nTheir work explains how vocabulary relationships contribute to textual unity without requiring every connection to be expressed through a discourse marker.\n\n*Argument Summary:*\n\nTherefore, lexical cohesion can connect sentences and support coherence even when explicit discourse markers are absent.\n\n*ARGUMENT 4: GRAMMATICAL COHESION AND REFERENCE MAINTAIN TEXTUAL UNITY (4 MARKS)*\n\n*Explanation:*\n\nA text can remain coherent through grammatical relationships such as reference, substitution, and ellipsis. These devices connect sentences by allowing readers to identify previously mentioned people, objects, or ideas.\n\nPronouns and other referring expressions are especially useful because they establish relationships between sentences without requiring explicit discourse markers.\n\n*Example:*\n\n\"Sarah purchased a new laptop. She uses it for online classes. The device helps her complete assignments. Her teachers appreciate her progress.\"\n\nThe paragraph contains no explicit discourse markers such as \"moreover,\" \"therefore,\" or \"however.\"\n\n*Analysis:*\n\nThe pronoun \"she\" refers to Sarah, while \"it\" and \"the device\" refer to the laptop. The possessive expression \"her\" also maintains reference to Sarah.\n\nThese grammatical and lexical connections help readers follow the same participants and objects throughout the paragraph.\n\n*Supporting Concept:*\n\nHalliday and Hasan's theory of cohesion identifies reference, substitution, ellipsis, conjunction, and lexical cohesion as important cohesive resources.\n\nThe example demonstrates that reference can maintain textual connections even when explicit discourse markers are not used.\n\n*Argument Summary:*\n\nHence, grammatical cohesion provides an alternative way of maintaining continuity and meaning in a text.\n\n*ARGUMENT 5: READERS CAN INFER IMPLICIT RELATIONSHIPS BETWEEN IDEAS (4 MARKS)*\n\n*Explanation:*\n\nReaders actively participate in constructing meaning. They use reasoning, background knowledge, and pragmatic understanding to recognize relationships that are not directly expressed.\n\nA text can communicate contrast, cause and effect, or explanation without explicitly using discourse markers.\n\n*Example:*\n\n\"The roads were flooded. The university remained closed. Students attended online classes.\"\n\nThe paragraph does not contain explicit markers such as \"because,\" \"therefore,\" or \"as a result.\"\n\n*Analysis:*\n\nReaders can reasonably infer that flooding disrupted normal university activities and that online classes provided an alternative learning arrangement.\n\nThe cause-and-effect relationship is understood through the meaning of the sentences rather than through connecting expressions.\n\n*Supporting Concept:*\n\nPragmatics and inferencing explain how readers derive meanings from contextual information.\n\nSimilarly, coherence relations in discourse can be understood implicitly when the connection between ideas is sufficiently clear.\n\n*Argument Summary:*\n\nTherefore, readers' inferential abilities can establish meaningful relationships between sentences even without explicit discourse markers.\n\n*CRITICAL DISCUSSION: ARE DISCOURSE MARKERS COMPLETELY UNNECESSARY?*\n\nAlthough a text can remain coherent without explicit discourse markers, this does not mean that discourse markers have no importance.\n\nDiscourse markers make relationships between ideas clearer, reduce ambiguity, and guide readers through complicated arguments.\n\nFor example:\n\n*Without a Discourse Marker:*\n\n\"Ahmed studied hard. He failed the examination.\"\n\n*With a Discourse Marker:*\n\n\"Ahmed studied hard. However, he failed the examination.\"\n\nBoth versions can be understood, but the second version explicitly highlights the unexpected contrast between studying hard and failing the examination.\n\nSimilarly, academic essays, research articles, and argumentative writing often benefit from discourse markers because they help readers follow complex reasoning.\n\nHowever, excessive or inappropriate use of discourse markers may make writing unnatural or misleading. A paragraph containing many connecting words can still lack coherence if its ideas are unrelated.\n\nTherefore, discourse markers are useful tools for improving clarity, but they cannot independently guarantee coherence.\n\n*CONCLUSION*\n\nIn conclusion, a text can remain coherent and meaningful without explicit discourse markers because coherence depends on the logical organization and interpretation of ideas rather than connecting expressions alone.\n\nThe five arguments demonstrate that logical sequencing, contextual knowledge, lexical cohesion, grammatical reference, and inferential understanding can maintain meaningful relationships between sentences.\n\nThe distinction between coherence and cohesion is particularly important because a text may contain cohesive expressions without developing a clear overall meaning. Similarly, a text may remain coherent even when explicit discourse markers are absent.\n\nAlthough discourse markers improve clarity and guide readers through complex information, they are not an absolute requirement for meaningful communication.\n\nTherefore, I strongly agree that coherence can exist without discourse markers, provided that the ideas are logically connected, contextually relevant, and understandable to the intended audience.\n\n*REFERENCES*\n\nGrice, H. P. (1975). Logic and conversation. In P. Cole & J. L. Morgan (Eds.), *Syntax and semantics: Vol. 3. Speech acts* (pp. 41–58). Academic Press.\n\nHalliday, M. A. K., & Hasan, R. (1976). *Cohesion in English*. Longman.\n\nSchiffrin, D. (1987). *Discourse markers*. Cambridge University Press.\n\nYule, G. (1996). *Pragmatics*. Oxford University Press.",
+    "savedAt": "2026-11-30T15:39:19.128Z",
+    "source": "channel"
+  }
 ]
