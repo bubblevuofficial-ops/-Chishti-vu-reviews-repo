@@ -1,0 +1,9 @@
+[
+  {
+    "id": "gdbmx2iu768r75",
+    "code": "CS607",
+    "title": "*CS607 GDB SOLUTION*",
+    "text": "*CS607 GDB SOLUTION*\n\nI would choose the Constraint Satisfaction Problem (CSP) technique for preparing the university datesheet.\n\nCSP is suitable because it solves problems by assigning values while satisfying given constraints. Here, each exam can be treated as a variable, and available time slots and rooms can be used as possible values.\n\nThere are 9,000 students, so CSP can help avoid clashes by ensuring that no student has two exams in the same slot. It can also check room capacity and prevent assigning one room to multiple exams at the same time.\n\nIt can also consider back-to-back exams as an additional constraint. If a room becomes unavailable, the schedule can be revised by changing only the affected assignments while keeping other arrangements unchanged where possible.\n\nA simple search technique like BFS would be less suitable because it does not naturally handle multiple constraints and may explore many unnecessary combinations.",
+    "savedAt": "2026-11-30T00:20:01.406Z"
+  }
+]
