@@ -1,18 +1,24 @@
 [
- {
-  "id": "da3194ef9e794644",
-  "subject": "CS610",
-  "term": "MIDTERM",
-  "experience": "• MCQs: s\n\n• Short Questions: 1. Star topology ki diagram thi us ma btana tha Ka ye kon Se Topology Hy.\n\n• Long Questions: 1. Write down the complete command  Ping and Tracing\n\n• Waqar iddhu files SA tha aik conceptual tha. 2. LAN Ka related conceptual question tha is ma is ke type btane thi. Suppose in university campus,the bridge is used in its local area network. Explain in all the steps . How bridge builds up the address list of all attached computers.",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T17:22:29.803Z"
- },
- {
-  "id": "871acb88b0d3014d",
-  "subject": "CS610",
-  "term": "MIDTERM",
-  "experience": "How many types of network by mobility and which type or whicha catagory of network hai location and tracking issue? If there is a LAN network 100 device how we give hardware address to each Device?",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T17:22:30.609Z"
- }
+  {
+    "id": "da3194ef9e794644",
+    "subject": "CS610",
+    "term": "MIDTERM",
+    "experience": "• MCQs: s\n\n• Short Questions: 1. Star topology ki diagram thi us ma btana tha Ka ye kon Se Topology Hy.\n\n• Long Questions: 1. Write down the complete command  Ping and Tracing\n\n• Waqar iddhu files SA tha aik conceptual tha. 2. LAN Ka related conceptual question tha is ma is ke type btane thi. Suppose in university campus,the bridge is used in its local area network. Explain in all the steps . How bridge builds up the address list of all attached computers.",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T17:22:29.803Z"
+  },
+  {
+    "id": "871acb88b0d3014d",
+    "subject": "CS610",
+    "term": "MIDTERM",
+    "experience": "How many types of network by mobility and which type or whicha catagory of network hai location and tracking issue? If there is a LAN network 100 device how we give hardware address to each Device?",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T17:22:30.609Z"
+  },
+  {
+    "id": "chmx3fjxilr155",
+    "experience": "📖 *CS610 — Midterm Prep*\n\n🔥 *Important Topics:*\n• Ethernet fields\n• School LAN hub\n• Point-to-point\n• Topology scenario\n• Bridge states\n• VC bits\n• OSI layers\n• Checksum\n• TDM\n• ATM VPI/VCI\n• Missing destination address\n• AUI\n• Ping/Traceroute\n• Ethernet frame\n• Topology scenarios\n• Connectors\n• Explicit frame\n• Parity\n• Mesh links\n• Routing table\n• Data stuffing\n• Network classification\n• Repeaters\n• Availability tool\n• Bridges cyclic algorithm\n• Wiring\n• Topologies\n• Lectures 11-15 MCQs\n• Thick Ethernet\n• Fibre\n• Ipconfig\n• CRC\n• Manchester\n• Preamble\n• Reflector/AUI\n• Star/tree hub\n• Static routing\n• ATM\n• Classification by mobility/location\n• Chapters 4-6\n• Inter-city medium\n• Dijkstra\n• Bridge\n• CRC hardware\n• LAN question\n• LAN hardware address\n• Repeater distinction\n• Star topology diagram\n• LAN types\n• Bridge list\n\n🎥 *Important Lectures:*\nPlaylist ke lectures sequence-wise karo\nLectures 4-6 aur 11-15 par khaas tawajjo do.\n\n💡 *Study Tips:*\n• Handout se concepts clear karo, phir lectures dekho.\n• Ethernet frame, topology aur OSI layers ke diagrams yaad karo.\n• Important topics ko pehle revise karo.\n\n🎬 *Best Playlist:*\n📚 *Handouts by Noman Khan:*\n\n> 𝑽𝒊𝒓𝒕𝒖𝒂𝒍 𝑼𝒏𝒊𝒗𝒆𝒓𝒔𝒊𝒕𝒚 | 𝑺𝒕𝒖𝒅𝒆𝒏𝒕𝒔 𝑯𝒖𝒃 🦋🎓📚",
+    "savedAt": "2026-11-30T15:35:49.869Z",
+    "source": "channel"
+  }
 ]
