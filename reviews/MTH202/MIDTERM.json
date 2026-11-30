@@ -1,42 +1,48 @@
 [
- {
-  "id": "e67f573ea13fffa9",
-  "subject": "MTH202",
-  "term": "MIDTERM",
-  "experience": "• MCQs: bhi boht easy tha.\n\n• Subjective: main yehi tha aur objective bhi boht easy tha.\n\n• 4, 1, -2, …, is -77 . han main yehi tha aur",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T19:21:18.405Z"
- },
- {
-  "id": "4767dee3d80671eb",
-  "subject": "MTH202",
-  "term": "MIDTERM",
-  "experience": "• MCQs: s files mai se ay tha.\n\n• Short Questions: prove that A ∪ A' = A' ∪ A = U?\n\n• Long Questions: Bijective function",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T19:21:19.412Z"
- },
- {
-  "id": "2f40bedff6fe6863",
-  "subject": "MTH202",
-  "term": "MIDTERM",
-  "experience": "• MCQs: s bht simple thy 2 ya 3 thory conceptual thy but meny un mesy b 2 solve kr hi lie thy bs mathtype ki practice zyada achi ni thi islie mujhy time management me mushkil hwi thori\n\n• Short Questions: Qs 3marks k thy 1bht simple tha 2nd tha proof isi trah 2 long 5marks k Qs thy un mesy b 1 mushkil proof tha doosra truth table asan tha\n\n• Long Questions: 5marks k Qs thy un mesy b 1 mushkil proof tha doosra truth table asan tha\n\n• Mostly paper 14 s thy jo k achy hogae or wo memy yt pe mam kinza ki mid term preparation video sy samjhy thy easily hgae but 2Yt pe kinza bilal mam k lectures attend krlen to poora paper hjae ga me to sirf 1 video dekh kr gya to 20marks ka paper attempt kr aya",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T19:21:20.393Z"
- },
- {
-  "id": "1bb6637e0728a35b",
-  "subject": "MTH202",
-  "term": "MIDTERM",
-  "experience": "• MCQs: s were very easy basic mcqs\n\n• Union and intersection sa related s .. 1. 2. 3 . Transitive, reflexive and anti symmetric property sa related questions tha ( phi) ko prove krna tha .. AK question yad nhi muja ..",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T19:21:21.403Z"
- },
- {
-  "id": "a683df0063eef2d1",
-  "subject": "MTH202",
-  "term": "MIDTERM",
-  "experience": "• MCQs: a easy thay.. Kch statement thin.. Kch conceptual or kch solve krnay waly bi thay.. Like for function f(x) find x value , find value of f(1), of if f=,^-1 then find some values..\n\n• Handouts ko achay sai kr loo.. Veen diagram. Conservation law. Function. Logic relations. Valid / invalid argument. Baki wohi solve krnay walay thay. Kch s mid term preparation by kinza Bilal mai sai bi thay. As for questions.. Logic waly topics mai sai that, final values find krni thi. Statement ki final value given thi usay prove krna tha.. Reflexive, symmetric sets ki diagram di hoi thi, us mai sai sets find krnay that or un ki properties batana thi.. Or last question mai aak set or us kai relation given thay prove krna tha kai wo non symmetric hayn ya nai...",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T19:21:21.998Z"
- }
+  {
+    "id": "e67f573ea13fffa9",
+    "subject": "MTH202",
+    "term": "MIDTERM",
+    "experience": "• MCQs: bhi boht easy tha.\n\n• Subjective: main yehi tha aur objective bhi boht easy tha.\n\n• 4, 1, -2, …, is -77 . han main yehi tha aur",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T19:21:18.405Z"
+  },
+  {
+    "id": "4767dee3d80671eb",
+    "subject": "MTH202",
+    "term": "MIDTERM",
+    "experience": "• MCQs: s files mai se ay tha.\n\n• Short Questions: prove that A ∪ A' = A' ∪ A = U?\n\n• Long Questions: Bijective function",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T19:21:19.412Z"
+  },
+  {
+    "id": "2f40bedff6fe6863",
+    "subject": "MTH202",
+    "term": "MIDTERM",
+    "experience": "• MCQs: s bht simple thy 2 ya 3 thory conceptual thy but meny un mesy b 2 solve kr hi lie thy bs mathtype ki practice zyada achi ni thi islie mujhy time management me mushkil hwi thori\n\n• Short Questions: Qs 3marks k thy 1bht simple tha 2nd tha proof isi trah 2 long 5marks k Qs thy un mesy b 1 mushkil proof tha doosra truth table asan tha\n\n• Long Questions: 5marks k Qs thy un mesy b 1 mushkil proof tha doosra truth table asan tha\n\n• Mostly paper 14 s thy jo k achy hogae or wo memy yt pe mam kinza ki mid term preparation video sy samjhy thy easily hgae but 2Yt pe kinza bilal mam k lectures attend krlen to poora paper hjae ga me to sirf 1 video dekh kr gya to 20marks ka paper attempt kr aya",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T19:21:20.393Z"
+  },
+  {
+    "id": "1bb6637e0728a35b",
+    "subject": "MTH202",
+    "term": "MIDTERM",
+    "experience": "• MCQs: s were very easy basic mcqs\n\n• Union and intersection sa related s .. 1. 2. 3 . Transitive, reflexive and anti symmetric property sa related questions tha ( phi) ko prove krna tha .. AK question yad nhi muja ..",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T19:21:21.403Z"
+  },
+  {
+    "id": "a683df0063eef2d1",
+    "subject": "MTH202",
+    "term": "MIDTERM",
+    "experience": "• MCQs: a easy thay.. Kch statement thin.. Kch conceptual or kch solve krnay waly bi thay.. Like for function f(x) find x value , find value of f(1), of if f=,^-1 then find some values..\n\n• Handouts ko achay sai kr loo.. Veen diagram. Conservation law. Function. Logic relations. Valid / invalid argument. Baki wohi solve krnay walay thay. Kch s mid term preparation by kinza Bilal mai sai bi thay. As for questions.. Logic waly topics mai sai that, final values find krni thi. Statement ki final value given thi usay prove krna tha.. Reflexive, symmetric sets ki diagram di hoi thi, us mai sai sets find krnay that or un ki properties batana thi.. Or last question mai aak set or us kai relation given thay prove krna tha kai wo non symmetric hayn ya nai...",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T19:21:21.998Z"
+  },
+  {
+    "id": "chmx3fo2ror229",
+    "experience": "*MTH202 - Discrete Mathematics | Midterm Preparation Guidelines*\n*Lectures: 1 to 22*\n\n📍*Guidelines*\n\n*FROM*\n> VU GUIDE POINT 📓\n *For*\n> VU STUDENTS 🔳\n\n*Paper Pattern:*\nMCQs + Short Questions (3 Marks) + Long Questions (5 Marks)\n\n*Sab Se Important Topics:*\n\n*1. Logic & Propositional Logic*\nStatement, Negation, Conjunction, Disjunction, Implication, Biconditional. Truth Tables banana lazmi seekhein.\n\n*2. Sets & Set Operations*\nUnion, Intersection, Difference, Complement, Power Set. Venn Diagram se sawal hal karna.\n\n*3. Relations & Functions*\n- *Relation:* Ordered pairs ka set. Reflexive, Symmetric, Transitive.\n- *Function:* Har input ka sirf ek output. One-to-One, Onto, Bijective ka farq.\n\n*4. Mathematical Induction*\nBase Case + Inductive Step. 1 + 2 + 3 + ... + n = n(n+1)/2 wale sawal lazmi practice karein.\n\n*5. Counting & Combinatorics*\n- *Sum Rule / Product Rule*\n- *Permutation:* Jab order matter karta hai\n- *Combination:* Jab order matter nahi karta\n\n*6. Graph Theory (Basic)*\nVertex, Edge, Degree, Path, Cycle. Handshaking Theorem yaad rakhein.\n\n*Lazmi Practice Karein:*\n1. Truth Table banana - AND, OR, NOT, IF-THEN\n2. Power Set nikalna - Agar set mein n elements hain to Power Set mein 2^n elements honge\n3. Induction ke 2 sawal - Har dafa paper mein aate hain\n4. Function check karna - One-to-One hai ya Onto\n\n*Quick Tip:*\nMTH202 mein ratta nahi chalega. Sirf ek formula yaad karein aur usko 3-4 sawalon par apply karein. MCQs mein Truth Table se hi jawab nikal aata hai.\n\nSave this post. Share with your classmates.\n\n_Best of Luck Everyone_ ♥️\n\n📍*Follow For More Updates* 😇\n`JazakAllah Khair` 🤲\n*_𝐕𝐔 𝐆𝐔𝐈𝐃𝐄 𝐏𝐎𝐈𝐍𝐓_*📓\n\n*Follow for more guidance*\n\n#MTH202 #DiscreteMathematics #VUMidterm #VirtualUniversity #MidtermPreparation #StudyGuide",
+    "savedAt": "2026-11-30T15:39:03.300Z",
+    "source": "channel"
+  }
 ]
