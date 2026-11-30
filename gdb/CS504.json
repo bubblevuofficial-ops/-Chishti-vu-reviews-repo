@@ -85,5 +85,12 @@
     "title": "📚 *GDB — CS504*",
     "text": "📚 *GDB — CS504*\n\n**Option 1:** Yes, the design of data flows between system processes and data stores can significantly affect the consistency and accuracy of system outputs.\n\n**Reason:** Improper design of data flows between processes and data stores is a major cause of inconsistencies in system outputs, because unnecessary intermediate processes and indirect data paths allow confirmations, duplicate records, and payment mismatches to occur without proper checks.",
     "savedAt": "2026-11-30T00:18:21.660Z"
+  },
+  {
+    "id": "gdbmx3fery7r55",
+    "code": "CS504",
+    "title": "*CS504 GDB SOLUTION*",
+    "text": "*CS504 GDB SOLUTION*\n**Option 1: Yes**\n\n**Reason:** Improper design of data flows between processes and data stores can cause duplicate records, incorrect appointment confirmations, and incomplete payment updates. Clearly defined and direct data flows with proper process sequencing and validation are essential to ensure accurate and consistent system outputs.",
+    "savedAt": "2026-11-30T15:31:49.150Z"
   }
 ]
