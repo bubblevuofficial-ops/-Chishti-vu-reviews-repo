@@ -1,0 +1,9 @@
+[
+  {
+    "id": "gdbmx3fcn4dr1",
+    "code": "MGT201",
+    "title": "*MGT201 GDB Solution*",
+    "text": "*MGT201 GDB Solution*\n\nTopic: Time Value of Money — Annuity and its Types\nMr. Saad needs Rs. 2,000,000 after six years. The future value (FV) of each saving plan is calculated below.\nPlan A: Deposit Rs. 60,000 at the beginning of every six months\nAnnuity type: Annuity Due, because each deposit is made at the beginning of the period.\nPeriodic interest rate (i): 18% ÷ 2 = 9% per semi-annual period.\nNumber of periods (n): 6 years × 2 = 12 periods.\nFormula: FV = PMT × FVIFA(i, n) × (1 + i)\nFVIFA = [(1 + i)ⁿ − 1] ÷ i\nFVIFA(9%, 12) = [(1.09)¹² − 1] ÷ 0.09 = 20.14072\nFV = Rs. 60,000 × 20.14072 × 1.09 = Rs. 1,317,203.07\nPlan B: Deposit Rs. 60,000 at the end of every quarter\nAnnuity type: Ordinary Annuity (Annuity Immediate), because each deposit is made at the end of the period.\nPeriodic interest rate (i): 18% ÷ 4 = 4.5% per quarterly period.\nNumber of periods (n): 6 years × 4 = 24 periods.\nFormula: FV = PMT × FVIFA(i, n)\nFVIFA = [(1 + i)ⁿ − 1] ÷ i\nFVIFA(4.5%, 24) = [(1.045)²⁴ − 1] ÷ 0.045 = 41.68920\nFV = Rs. 60,000 × 41.68920 = Rs. 2,501,351.78\nRecommendation\nPlan B is more suitable for Mr. Saad. Its future value is approximately Rs. 2,501,352, which exceeds the required Rs. 2,000,000 by about Rs. 501,352. Plan A accumulates only about Rs. 1,317,203 and falls short of the target. Therefore, Plan B meets the stated savings goal, assuming the quoted interest rates remain applicable.\n\n`𝑽𝑼 𝑯𝑬𝑳𝑷 𝑺𝑸𝑼𝑨𝑫`",
+    "savedAt": "2026-11-30T15:30:09.518Z"
+  }
+]
