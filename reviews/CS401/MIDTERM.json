@@ -53,5 +53,11 @@
     "experience": "*\na lot of questions repeat from KeyToSuccess mid MCQ video, even got a short question from it; types of wraparound\nif 32 is divided by 16, what's the quotent\ntypes of DIV\nSS, CS IP\nwrite physical address of DADD:6727 and 1DDD:F1F0 (long)\nsegment something, where's the best place to store it i forgot",
     "savedAt": "2026-11-30T15:33:17.520Z",
     "source": "channel"
+  },
+  {
+    "id": "chmx3fy72or478",
+    "experience": "CS401 Midterm Review (03 June 2026) CURRENT PAPER MIDTERM\n\n📌 MCQs:\n•1. Screen is a two dimensional... 25 rows&80column\n2.jump \"jc\" taken ... Ax\n3.when 32 bits numbers is divided by 16 bit the quotient will be ....Ax\n4.data we want some operations .... Operands\n5.DIV instructions has.... two forms\n6.35 is a shifter by 2 bits to lefts the new value by ... 140\n7.which bit indicate the sign of number binary number....\nLeft most\n8.register hold address of data ... Dx\n9.by code segment assiocited with ........ Register ans C's not sure\n10.extend ASCII total character .. in bits\n256,8 and\n11.purpose of assembler in constant\nTo convert instant menmonics to number\n12.register always works in reaction to the segment base stored in CS register.... Ans nhn pta\n13.to transfer control back , the Ret instructions..... No arguments\n14.phyical address segment pair AB01:FFFF\nAns nhn pta\n\n📌 Short Questions:\n• size of address bus in 8085 process and memory use where\n•which bit operator used for bit selective setting bit selective setting\nSelecting but clearing\n\n📌 Long Question\nQuestion 1.Assembler :\n1.set ES register to video memory\n2.write a character 'A' in first first video the blue background and white foreground.\nQuestion 2.\nPhysical address\n1.DADD:6727\n2.1DDD:5FF0\n\n📍Stay connected and follow \"𝐕𝐈𝐑𝐓𝐔𝐀𝐋 𝐀𝐋𝐄𝐑𝐓'𝐒 𝐎𝐅𝐅𝐈𝐂𝐈𝐀𝐋\" WhatsApp Channel for the latest updates on Past Papers, Jobs, Scholarships, Internships, and much more:",
+    "savedAt": "2026-11-30T15:46:55.440Z",
+    "source": "channel"
   }
 ]
