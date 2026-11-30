@@ -1,74 +1,80 @@
 [
- {
-  "id": "54e652d978e36ecd",
-  "subject": "EDU406",
-  "term": "FINALTERM",
-  "experience": "• MCQs: s\n\n• 1. 2. 3. 4. 5. 6. 7.",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T17:39:11.981Z"
- },
- {
-  "id": "e2061ca733f39a6d",
-  "subject": "EDU406",
-  "term": "FINALTERM",
-  "experience": "• MCQs: s were from file others were from handouts and conceptual based.\n\n• Short Questions: and in long question\n\n• Long Questions: question\n\n• Five or six",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T17:39:12.780Z"
- },
- {
-  "id": "0d13f2a97a1f8bde",
-  "subject": "EDU406",
-  "term": "FINALTERM",
-  "experience": "• MCQs: s paradox file sy thy Baki handouts sa.\n\n• Short Questions: Six phases of dewy model\n\n• Long Questions: Inward and outward reflection\n\n• Kuch Difference between written and dialogue methods. Role of reflective practitioner in class room.",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T17:39:13.492Z"
- },
- {
-  "id": "5faae1ae3bd571cb",
-  "subject": "EDU406",
-  "term": "FINALTERM",
-  "experience": "• MCQs: s paradox toolkit sy\n\n• Subjective: Mcqs paradox toolkit sy\n\n• 1. 2. 3. 4. 5. 6. 7.",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T17:39:14.101Z"
- },
- {
-  "id": "cbe9c43cfcd042e0",
-  "subject": "EDU406",
-  "term": "FINALTERM",
-  "experience": "• MCQs: totally conceptual\n\n• Short Questions:\n\n• Long Questions:\n\n• Subjective:\n\n• 1. 2. 3. 4.",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T17:39:14.786Z"
- },
- {
-  "id": "4a51b4ed8f30ec37",
-  "subject": "EDU406",
-  "term": "FINALTERM",
-  "experience": "• MCQs: 3-4 current quizez mein say thay Kuch Tanveer ki files say thay koi 4-5 aur Baki saray conceptual say thay\n\n• Short Questions: ) .\n\n• Long Questions: )\n\n• Subjective: mein\n\n• 1. 2-3. 4. 5. Constraint or barriers in the way of supervision (",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T17:39:22.101Z"
- },
- {
-  "id": "3648296065660ffa",
-  "subject": "EDU406",
-  "term": "FINALTERM",
-  "experience": "• MCQs: S :\n\n• Short Questions: Q1 :  Names of 6 phases in Deweys model of reflection.\n\n• Long Questions: Q1 : Constraints and barriers in supervision.\n\n• 15 from Vu toolkit and others were taken from handouts. Q1 : Names of 6 phases in Deweys model of reflection. Q2 : Name any 3 steps of Socratic method for reflection. Q3: 2 outcomes when teacher does not critically reflect on thoughts. Q4: Don't remember. Q2 : Any four stages in team development. Q3 : Difference between reflective writing and reflexive writing.",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T17:39:22.810Z"
- },
- {
-  "id": "7827ce20886ec2ad",
-  "subject": "EDU406",
-  "term": "FINALTERM",
-  "experience": "• MCQs: s k liye paradox k mcqs isky ilawa tanveer ki 3,4 mcqs wali file achy se prepare krlo saary mcqs udhr se hi thy\n\n• Short Questions: 👉Discuss the three stages involved in developing a Grounded Theory.\n\n• Long Questions: 👉Explain stages of team development?\n\n• Discuss the three stages involved in developing a Grounded Theory. How Do Technological Innovations Help in Classroom Learning? Differentiate Between Reflective Writing and Dialogic Reflection. What is Inquiry According to Cochran-Smith? Explain stages of team development? Explain 4D cycle? Explain the role of technological tools in the teaching-learning process.",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T17:39:23.610Z"
- },
- {
-  "id": "a9eb193788a9f3f5",
-  "subject": "EDU406",
-  "term": "FINALTERM",
-  "experience": "• MCQs: s sb vutoolkit paradox sy kush conceptual\n\n• Short Questions: ma 3stages of community of practice?\n\n• Long Questions: diffrence btw reflective writing and reflexive writing?\n\n• explain proficiency of the teacher as a reflective practitioners? names three stages of Appreciative inquiry (AI)?",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T17:39:24.391Z"
- }
+  {
+    "id": "54e652d978e36ecd",
+    "subject": "EDU406",
+    "term": "FINALTERM",
+    "experience": "• MCQs: s\n\n• 1. 2. 3. 4. 5. 6. 7.",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T17:39:11.981Z"
+  },
+  {
+    "id": "e2061ca733f39a6d",
+    "subject": "EDU406",
+    "term": "FINALTERM",
+    "experience": "• MCQs: s were from file others were from handouts and conceptual based.\n\n• Short Questions: and in long question\n\n• Long Questions: question\n\n• Five or six",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T17:39:12.780Z"
+  },
+  {
+    "id": "0d13f2a97a1f8bde",
+    "subject": "EDU406",
+    "term": "FINALTERM",
+    "experience": "• MCQs: s paradox file sy thy Baki handouts sa.\n\n• Short Questions: Six phases of dewy model\n\n• Long Questions: Inward and outward reflection\n\n• Kuch Difference between written and dialogue methods. Role of reflective practitioner in class room.",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T17:39:13.492Z"
+  },
+  {
+    "id": "5faae1ae3bd571cb",
+    "subject": "EDU406",
+    "term": "FINALTERM",
+    "experience": "• MCQs: s paradox toolkit sy\n\n• Subjective: Mcqs paradox toolkit sy\n\n• 1. 2. 3. 4. 5. 6. 7.",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T17:39:14.101Z"
+  },
+  {
+    "id": "cbe9c43cfcd042e0",
+    "subject": "EDU406",
+    "term": "FINALTERM",
+    "experience": "• MCQs: totally conceptual\n\n• Short Questions:\n\n• Long Questions:\n\n• Subjective:\n\n• 1. 2. 3. 4.",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T17:39:14.786Z"
+  },
+  {
+    "id": "4a51b4ed8f30ec37",
+    "subject": "EDU406",
+    "term": "FINALTERM",
+    "experience": "• MCQs: 3-4 current quizez mein say thay Kuch Tanveer ki files say thay koi 4-5 aur Baki saray conceptual say thay\n\n• Short Questions: ) .\n\n• Long Questions: )\n\n• Subjective: mein\n\n• 1. 2-3. 4. 5. Constraint or barriers in the way of supervision (",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T17:39:22.101Z"
+  },
+  {
+    "id": "3648296065660ffa",
+    "subject": "EDU406",
+    "term": "FINALTERM",
+    "experience": "• MCQs: S :\n\n• Short Questions: Q1 :  Names of 6 phases in Deweys model of reflection.\n\n• Long Questions: Q1 : Constraints and barriers in supervision.\n\n• 15 from Vu toolkit and others were taken from handouts. Q1 : Names of 6 phases in Deweys model of reflection. Q2 : Name any 3 steps of Socratic method for reflection. Q3: 2 outcomes when teacher does not critically reflect on thoughts. Q4: Don't remember. Q2 : Any four stages in team development. Q3 : Difference between reflective writing and reflexive writing.",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T17:39:22.810Z"
+  },
+  {
+    "id": "7827ce20886ec2ad",
+    "subject": "EDU406",
+    "term": "FINALTERM",
+    "experience": "• MCQs: s k liye paradox k mcqs isky ilawa tanveer ki 3,4 mcqs wali file achy se prepare krlo saary mcqs udhr se hi thy\n\n• Short Questions: 👉Discuss the three stages involved in developing a Grounded Theory.\n\n• Long Questions: 👉Explain stages of team development?\n\n• Discuss the three stages involved in developing a Grounded Theory. How Do Technological Innovations Help in Classroom Learning? Differentiate Between Reflective Writing and Dialogic Reflection. What is Inquiry According to Cochran-Smith? Explain stages of team development? Explain 4D cycle? Explain the role of technological tools in the teaching-learning process.",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T17:39:23.610Z"
+  },
+  {
+    "id": "a9eb193788a9f3f5",
+    "subject": "EDU406",
+    "term": "FINALTERM",
+    "experience": "• MCQs: s sb vutoolkit paradox sy kush conceptual\n\n• Short Questions: ma 3stages of community of practice?\n\n• Long Questions: diffrence btw reflective writing and reflexive writing?\n\n• explain proficiency of the teacher as a reflective practitioners? names three stages of Appreciative inquiry (AI)?",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T17:39:24.391Z"
+  },
+  {
+    "id": "chmx2is526r30",
+    "experience": "EDU406 ASSIGNMENT SOLUTION\n\nTask 1: AI Prompt Engineering & Raw Vignette (Glimpse) Generation\n\nPrimary Prompt Used:\n\"Write a 250-word reflective journal entry from the perspective of a school teacher dealing with student disengagement and classroom management issues.\"\n\nUnedited, Raw AI Output:\nToday was one of those days where keeping the classroom under control felt nearly impossible. As soon as I walked in, the noise level was deafening. Students were chatting across the room, tossing paper balls, and paying zero attention to the lesson plan I had carefully prepared. I felt an immediate wave of frustration wash over me. Why don't they care about their education? Why must I constantly police their behavior instead of actually teaching?\n\nI raised my voice, demanding silence, which only worked for about five minutes before the whispering started up again. A few students in the back rows had their heads down on their desks, completely checked out, while others stared blankly out the window. I realized my traditional lecture style wasn't reaching them at all, but in the moment, I didn't know what else to do. I just powered through the textbook chapters, feeling exhausted and defeated by the final bell.\n\nReflecting on this afternoon, I know I need to change something. Managing a disruptive classroom drains all my energy and leaves no room for actual learning. Tomorrow, I need to figure out a way to make my lessons more interactive so they stop zoning out. Maybe I can incorporate more group work or ask better questions to spark their curiosity. Classroom management isn't just about punishment; it's about engagement. I hope tomorrow goes better.\n\nTask 2: Critical Analysis and Categorization\n\n1. Reflection Depth (Topics 43 & 44)\n   · Descriptive vs. Critically Reflective: The raw AI text is largely descriptive rather than critically reflective. While it expresses surface-level frustration and a vague desire to change, it fails to deeply analyze the root causes of the disengagement, the teacher's own pedagogical assumptions, or the broader systemic factors at play.",
+    "savedAt": "2026-11-30T00:18:25.566Z",
+    "source": "channel"
+  }
 ]
