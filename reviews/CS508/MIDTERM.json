@@ -1,10 +1,16 @@
 [
- {
-  "id": "661d6137b1da8899",
-  "subject": "CS508",
-  "term": "MIDTERM",
-  "experience": "• MCQs: s provided by paradox, others are conceptual\n\n• Short Questions: s are from mcqs provided by paradox, others are conceptual\n\n• 3 to 4 msqs are from Names of language designers Outputs of LISP Output of ada calculations",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T17:15:11.279Z"
- }
+  {
+    "id": "661d6137b1da8899",
+    "subject": "CS508",
+    "term": "MIDTERM",
+    "experience": "• MCQs: s provided by paradox, others are conceptual\n\n• Short Questions: s are from mcqs provided by paradox, others are conceptual\n\n• 3 to 4 msqs are from Names of language designers Outputs of LISP Output of ada calculations",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T17:15:11.279Z"
+  },
+  {
+    "id": "chmx3fmzanr207",
+    "experience": "📖 *CS508 — Midterm Prep*\n\n🔥 *Important Topics:*\n• S(LABEL3)F(LABEL4) — short question\n• Language ke factors — task select karte waqt\n• 2-D array — \"COMPUTERSCIENCES\" ko 2-D array mein likhna\n• Solve-type questions — jaise (> (/ 3.0 5)), sqrt wale\n• MCQs files aur handouts se thay, easy thay\n\n🎥 *Important Lectures:*\n• Playlist ke lectures sequence-wise karo\n\n💡 *Study Tips:*\n• 2-D array wali practice lazmi karo — long question mein aaya tha\n• Solve-type expressions (division, sqrt) haath se solve kar ke dekho\n• Language factors wala concept parho\n• MCQs easy thay — handouts se basic concepts clear rakho\n\n🎬 *Best Playlist:*\n\n📚 *Handouts by Noman Khan:*\n\n> 𝑽𝒊𝒓𝒕𝒖𝒂𝒍 𝑼𝒏𝒊𝒗𝒆𝒓𝒔𝒊𝒕𝒚 | 𝑺𝒕𝒖𝒅𝒆𝒏𝒕𝒔 𝑯𝒖𝒃 🦋🎓📚",
+    "savedAt": "2026-11-30T15:38:12.143Z",
+    "source": "channel"
+  }
 ]
