@@ -1,34 +1,40 @@
 [
- {
-  "id": "381ec3f431bc8252",
-  "subject": "CS435",
-  "term": "MIDTERM",
-  "experience": "• MCQs: s VU ROCKEY WALI FILE SA AY THA\n\n• Short Questions: Name of major types of Ethernet switches\n\n• Long Questions: 5 characteristics of public Cloud computing deployment model\n\n• What is meant by template of virtual server.",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T17:10:44.984Z"
- },
- {
-  "id": "382c0d5c40cfeab8",
-  "subject": "CS435",
-  "term": "MIDTERM",
-  "experience": "• MCQs: s\n\n• Short Questions: s\n\n• Long Questions: Names of Deployment method by cloud computing\n\n• OpenID i an Identity a a service (IDaaS).",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T17:10:45.692Z"
- },
- {
-  "id": "201fdcd5dac9f96d",
-  "subject": "CS435",
-  "term": "MIDTERM",
-  "experience": "• Short Questions: Qs:\n\n• Long Questions: Qs:\n\n• 1. write 3 tiers of world wide interconnectivity and their roles. 2. what is Template In Virtual Machine? write types of cloud deployement model?",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T17:10:46.507Z"
- },
- {
-  "id": "24d4a4b296af667d",
-  "subject": "CS435",
-  "term": "MIDTERM",
-  "experience": "• MCQs: s were entirely conceptual but some MCQs related to VM.\n\n• The  Question 1: Enlist three cloud-based database models.  Question 2: Five characteristics of cloud computing for business.  Question 3: Two types of hypervisor virtualization.  Question 4: Procedure of OpenID.",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T17:10:47.202Z"
- }
+  {
+    "id": "381ec3f431bc8252",
+    "subject": "CS435",
+    "term": "MIDTERM",
+    "experience": "• MCQs: s VU ROCKEY WALI FILE SA AY THA\n\n• Short Questions: Name of major types of Ethernet switches\n\n• Long Questions: 5 characteristics of public Cloud computing deployment model\n\n• What is meant by template of virtual server.",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T17:10:44.984Z"
+  },
+  {
+    "id": "382c0d5c40cfeab8",
+    "subject": "CS435",
+    "term": "MIDTERM",
+    "experience": "• MCQs: s\n\n• Short Questions: s\n\n• Long Questions: Names of Deployment method by cloud computing\n\n• OpenID i an Identity a a service (IDaaS).",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T17:10:45.692Z"
+  },
+  {
+    "id": "201fdcd5dac9f96d",
+    "subject": "CS435",
+    "term": "MIDTERM",
+    "experience": "• Short Questions: Qs:\n\n• Long Questions: Qs:\n\n• 1. write 3 tiers of world wide interconnectivity and their roles. 2. what is Template In Virtual Machine? write types of cloud deployement model?",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T17:10:46.507Z"
+  },
+  {
+    "id": "24d4a4b296af667d",
+    "subject": "CS435",
+    "term": "MIDTERM",
+    "experience": "• MCQs: s were entirely conceptual but some MCQs related to VM.\n\n• The  Question 1: Enlist three cloud-based database models.  Question 2: Five characteristics of cloud computing for business.  Question 3: Two types of hypervisor virtualization.  Question 4: Procedure of OpenID.",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T17:10:47.202Z"
+  },
+  {
+    "id": "chmx3fgjgvr90",
+    "experience": "*\nCS435\n\nSHORT:\n1-There are different options available to migrate VM from source to destination host. Write the names of any three options for VM migration.\n\n2-Write down the names of two parts of legal agreement or terms of a service according to NIST.\n\nLONG:\n1-Cloud computing provides different kinds of deployment models in real environment. You are required to write the names of deployment models provided by cloud computing.\n\n2-Write the names of any five security threats.\n\nOverall paper easy tha bht hi just prepared handouts 2 hours ki video ki thi modules cover krny k lye\nyoutube channel name (Byte class)\nvideo name (CS435 Cloud Computing | Midterm Syllabus Summary | Important topics & Current Paper | Byte Class)\n exam sy phly yt prepation mcqs videos ki thi kuch whan sy bhi thy mcqs\naur current papers kiye thy sary short&long current papers ma sy hi repeated thy",
+    "savedAt": "2026-11-30T15:33:11.695Z",
+    "source": "channel"
+  }
 ]
