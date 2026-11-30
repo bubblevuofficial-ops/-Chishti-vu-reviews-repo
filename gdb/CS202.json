@@ -1,0 +1,9 @@
+[
+  {
+    "id": "gdbmx3fdu1jr23",
+    "code": "CS202",
+    "title": "*Cs202 GDB*",
+    "text": "*Cs202 GDB*\n\n*Selected Option:** CSS-based layout\n\n**Justification:**\nCSS-based layout best suits the portal. It separates content from presentation, so the header, navigation menu, announcement panel, main event schedule and footer can be styled consistently from one stylesheet. Flexbox/Grid and media queries make the page responsive across desktops, tablets and phones. It also gives cleaner code, easier maintenance, faster loading and better accessibility. Its limitation is a steeper learning curve and some browser-compatibility testing. Table-based layouts are rigid, bloated, poorly responsive and meant only for tabular data, such as the event schedule itself.",
+    "savedAt": "2026-11-30T15:31:05.189Z"
+  }
+]
