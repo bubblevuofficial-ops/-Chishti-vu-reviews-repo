@@ -134,5 +134,12 @@
     "text": "📝 *CS402 GDB SOLUTION* 📝\n╭───────────────────\n│ 📌 *Subject:* CS402\n╰───────────────────\n\n*Answer:* The most favorable machine for recognizing these commands is the **Finite Automaton (FA)**.\n\nThe fixed set of voice commands forms a finite language, which is a subset of regular languages. An FA is the simplest and most memory-efficient automaton capable of recognizing regular languages. It inherently reads one letter at a time, making exactly one deterministic move for each letter, perfectly aligning with the device's limited memory, battery, and the requirement for immediate, single-move processing. NFA and TG, while also capable, introduce unnecessary complexity (nondeterminism or string transitions) that would be less efficient for this specific, constrained scenario.",
     "savedAt": "2026-11-25T18:09:43.715Z",
     "channel": "LMS Support Center"
+  },
+  {
+    "id": "gdbmx2ii5o5r6",
+    "code": "CS402",
+    "title": "*CS402 – GDB SOLUTION BY NINJA*",
+    "text": "*CS402 – GDB SOLUTION BY NINJA*\n\n*Answer: Finite Automaton (FA)*\n\n*The given commands form a finite regular language because the set of commands is fixed and finite. Finite Automaton reads the input one letter at a time and follows exactly one deterministic path for each letter. This makes it suitable for immediate acceptance or rejection and efficient for a device with limited memory and battery power.*\n\n*For More Solutions Follow us*",
+    "savedAt": "2026-11-30T00:10:39.332Z"
   }
 ]
