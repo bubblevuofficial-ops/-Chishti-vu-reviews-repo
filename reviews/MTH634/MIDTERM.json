@@ -1,0 +1,8 @@
+[
+  {
+    "id": "chmx3fw68gr436",
+    "experience": "_\n*Derived Set*\n\n*Definition:*\nLet (X, T) is a topological space and A be a subset of X. Then the derived set of A, denoted as A' is the set of all limit points of A.\ni.e., A' = { x ∈ X | ∀ Ux ∈ T, A ∩ (Ux \\ {x}) ≠ ∅ }\n\n*Remarks:*\n- Derived set of A may or may not be subset of A.\n- Derived set of empty set is empty.\n\n*Example:*\nLet X = {a, b, c, d, e} and\nT = { ∅, {a}, {c, d}, {a, c, d}, {b, c, d, e}, X }\nbe a topology on X.\nConsider A = {a, b, c} ⊂ X.\nThen\nA' = {b, d, e}\n\nConsider B = {b, e} ⊂ X.\nThen\nB' = {b, e}\n\n*Example:*\nLet X = R with usual topology and A = {1, 1/2, 1/3, 1/4, 1/5, ...}\nThen\nA' = {0}\n\n*Example:*\nLet X = R with usual topology and A = (-1, 2)\nThen ...",
+    "savedAt": "2026-11-30T15:45:21.040Z",
+    "source": "channel"
+  }
+]
