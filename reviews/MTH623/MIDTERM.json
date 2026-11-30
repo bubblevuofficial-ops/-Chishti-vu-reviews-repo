@@ -4,5 +4,11 @@
     "experience": "*MTH623 MidTerm Paper Pattern & Syllabus*\n> *AzkaMughal | VU NextGen Scholars*🎓✨",
     "savedAt": "2026-11-30T15:38:45.767Z",
     "source": "channel"
+  },
+  {
+    "id": "chmx3fw4err435",
+    "experience": "_\n1) Define three characteristic of Kronecker delta\n2) Find Jacobies of spherical coordinate system\n3) A scaling transformation is given by matrix S Apply this transformation to P(4,1) and find its new transformation\nS = [ 2  0 ]\n    [ 0  3 ]\n\nLong:\n1) Calculate unit vector in cylindrical coordinate\n2) Find length of curve defined by\nr² = 2t , x² = 1 , 1 ≤ t ≤ 2\nMatrix is hyperbolic plane\ng11 = g22 = 1 / (x2)² , g12 = g21 = 0\n3) Apply a shear transformation parallel to x-axis with shear factor a = 2 to the point (3,1) and find new coordinate of P after transformation",
+    "savedAt": "2026-11-30T15:45:18.675Z",
+    "source": "channel"
   }
 ]
