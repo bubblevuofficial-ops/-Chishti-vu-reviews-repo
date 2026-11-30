@@ -22,5 +22,12 @@
     "text": "CS614 GDB Solution \n\n> DON'T COPY PASTE \nOpinion: Cheap cloud storage and compute make disciplined warehousing more important than ever, not obsolete.\n\nCheap storage solves only the cost of keeping data, not the problem of trusting it. If raw data is dumped into a lake and every analyst writes their own revenue logic, one will include returns, another will exclude discounts, and the finance team will get conflicting numbers, which is exactly what Bluebird Books's star schema and ETL pipelines prevent. A star schema gives one agreed definition of revenue, and ETL cleans and validates data once, so everyone reports from the same \"single source of truth.\" A cloud lake is still useful for storing raw data cheaply, but it works best alongside a modeled warehouse layer for reporting, so the finance team's concern is valid.   \n\n`𝑽𝑼 𝑯𝑬𝑳𝑷 𝑺𝑸𝑼𝑨𝑫`",
     "savedAt": "2026-11-25T09:58:28.331Z",
     "channel": "𝑽𝑼 𝑯𝑬𝑳𝑷 𝑺𝑸𝑼𝑨𝑫 | 𝑶𝑭𝑭𝑰𝑪𝑰𝑨𝑳 𝑺𝑻𝑼𝑫𝒀 𝑪𝑯𝑨𝑵𝑵𝑬𝑳"
+  },
+  {
+    "id": "gdbmx3fepa1r53",
+    "code": "CS614",
+    "title": "*CS614 GDB*",
+    "text": "*CS614 GDB*\n\nCheap cloud computing and storage do not, in my opinion, render traditional data warehouse modeling obsolete; rather, they increase the significance of disciplined data management. A cloud data lake can store a lot of raw data, but different analysts may get different results from the same data if there aren't enough ETL processes and a good star schema. Therefore, combining cloud technology with proper data modeling ensures data accuracy, consistency, and reliable business decisions.",
+    "savedAt": "2026-11-30T15:31:45.666Z"
   }
 ]
