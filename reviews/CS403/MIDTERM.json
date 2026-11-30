@@ -92,5 +92,11 @@
     "experience": "*\npaper was very easy.\nmcqs were mostly from first 10 chapter and few were from last ones.\nSHORT QUESTIONS:\n1. differenciate between procedural and non procedural languages.\n2. write 2 types of schema mapping in 3 level language.\nDETAIL QUESTIONS:\n1. DFD diagram was given and had to label with the maximum cardinalities. students, department, faculty, behavior, courses were the GIVEN entities.\n2. match the columns: 2 columns were given(column A AND B) and had to match the statements with their suitable headings.\nCOLUMN A                                                     COLUMN B\ni. data model                                                   (DON;T REMEMBER THE STATEMENTS CLEARLY)\nii. data modeling\niii. object oriented model\niv. relational language\nv. don't remember\n\nPREPARE FROM HANDOUTS AND LEARN DEFINITIONS OF MAIN TOPICS. FOCUS MOSTLY ON CHAPTER 12-18 AND 6-10.",
     "savedAt": "2026-11-30T15:33:34.385Z",
     "source": "channel"
+  },
+  {
+    "id": "chmx3fn12cr208",
+    "experience": "📖 *CS403 — Midterm Prep*\n\n🔥 *Important Topics:*\n• Join operations — theta join (formula + output nikalna)\n• Primary key aur Foreign key\n• Entity — sab se important topic (MCQs aur long dono mein)\n• ER diagram banana\n• DFD diagram banana\n• Subtype aur Supertype diagram\n• Overlapping aur Disjoint\n• Data levels — Entity, Attribute, Student data, Student data type, Data item\n• Cartesian product\n• Postfix / Prefix aur relationship, expression\n• Levels — external, internal, conceptual\n\n🎥 *Important Lectures:*\n• Playlist ke lectures sequence-wise karo\n\n💡 *Study Tips:*\n• Entity wala topic sab se zyada important hai — MCQs aur long dono mein aaya\n• ER aur DFD diagram banana ki practice karo\n• Theta join ka formula + output nikalna seekho\n• Data levels aur Cartesian product bhi revise karo\n\n🎬 *Best Playlist:*\n\n📚 *Handouts by Noman Khan:*\n\n> 𝑽𝒊𝒓𝒕𝒖𝒂𝒍 𝑼𝒏𝒊𝒗𝒆𝒓𝒔𝒊𝒕𝒚 | 𝑺𝒕𝒖𝒅𝒆𝒏𝒕𝒔 𝑯𝒖𝒃 🦋🎓📚",
+    "savedAt": "2026-11-30T15:38:14.436Z",
+    "source": "channel"
   }
 ]
