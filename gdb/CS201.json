@@ -134,5 +134,12 @@
     "text": "╭━━━〔 📚 *CS201* 〕━━━╮\n 📦 Total files: *279*\n╰━━━━━━━━━━━━━━╯\n\n 1️⃣ *Handouts* ➜ 33\n 2️⃣ *Midterm* ➜ 49\n 3️⃣ *Final Term* ➜ 116\n 4️⃣ *Quizzes* ➜ 13\n 5️⃣ *Assignments / GDB* ➜ 4\n 6️⃣ *Past Papers* ➜ 22\n 7️⃣ *Other* ➜ 42\n 8️⃣ *All files* ➜ 279\n\nReply with a number (e.g. *1*).\nFiles are sent 8 at a time. Use *.more* for the next batch.\n\n_⚡ Mr.Dark_",
     "savedAt": "2026-11-25T10:14:06.722Z",
     "channel": "120363410615782300@g.us"
+  },
+  {
+    "id": "gdbmx2is6osr31",
+    "code": "CS201",
+    "title": "*CS201 GDB SOLUTION*",
+    "text": "*CS201 GDB SOLUTION*\n\nRecommended Option: Two-Dimensional Array\n\nIn my opinion, a two-dimensional array is the better choice for this attendance system because it keeps employee records organized in rows and days in columns.\n\n1. Memory Usage: Both arrays require almost the same memory because they store 6,200 attendance values. A 2D array does not create extra storage for attendance records.\n2. Easy Access: Each employee's attendance can be accessed through their row, while each column represents a particular day. This makes updating and checking records easier.\n3. Program Logic: Calculating present days, finding consecutive absences, and preparing monthly reports becomes simpler because all records are arranged in a proper structure.\n4. Fewer Errors: It reduces confusion while accessing records because employee numbers and day numbers have separate positions.\n5. Readability and Scalability: The code becomes easier to understand, manage, and update. In the future, the system can be extended to store attendance for a full year.\n\nTherefore, I would recommend a two-dimensional array because it is more organized, readable, and suitable for the requirements of this system.",
+    "savedAt": "2026-11-30T00:18:27.468Z"
   }
 ]
