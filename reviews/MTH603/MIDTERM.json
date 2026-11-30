@@ -1,10 +1,16 @@
 [
- {
-  "id": "175dbf6e07b7336f",
-  "subject": "MTH603",
-  "term": "MIDTERM",
-  "experience": "• MCQs: s files mai se the mostly\n\n• Short Questions: 1- backward difference find karna tha\n\n• Long Questions: 1- 75 binary mai convert karna tha\n\n• Paper overall easy tha question 2- Relative error find karna tha question 2- Jacobbi method ka question tha 1 iteration find karni thu",
-  "difficulty": "Not Specified",
-  "savedAt": "2026-10-28T19:26:08.893Z"
- }
+  {
+    "id": "175dbf6e07b7336f",
+    "subject": "MTH603",
+    "term": "MIDTERM",
+    "experience": "• MCQs: s files mai se the mostly\n\n• Short Questions: 1- backward difference find karna tha\n\n• Long Questions: 1- 75 binary mai convert karna tha\n\n• Paper overall easy tha question 2- Relative error find karna tha question 2- Jacobbi method ka question tha 1 iteration find karni thu",
+    "difficulty": "Not Specified",
+    "savedAt": "2026-10-28T19:26:08.893Z"
+  },
+  {
+    "id": "chmx3fgw3hr96",
+    "experience": "*\nMTH603 Final Term Paper Review\n\nMCQs:\nMCQs zyada tar YouTube channel @hamzaversity ki videos se aaye thay. Agar kisi ne un videos ke concepts achi tarah prepare kiye hon to MCQs aasani se attempt kiye ja sakte thay.\n\nSubjective Questions:\n\n1. Secant Method ka question tha jisme function diya gaya tha aur X_0 aur X_1 ki values bhi given thin. In values ki madad se next iteration calculate karni thi.\n\n2. Method of Iteration par ek numerical question tha.\n\n3. Jacobi's Method ka question tha. Variables x, y, z ki equations given thin aur initial approximation (0,0,0)^T bhi di gayi thi.\n\n4. Lecture 20 se ek theoretical question aaya tha jisme Forward Difference, Backward Difference, Central Difference aur E operator se related expression/proof karna tha.\n\nOverall Review:\nPaper overall moderate tha. Jo students lectures aur HamzaVersity ki videos achi tarah prepare karke gaye thay, un ke liye paper manageable tha.",
+    "savedAt": "2026-11-30T15:33:28.061Z",
+    "source": "channel"
+  }
 ]
